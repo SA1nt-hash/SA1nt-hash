@@ -1,4 +1,4 @@
-# Hi, I'm Saint 👋
+# Hi, I'm Faith (Saint) 👋
 
 I'm a student learning Python and exploring software development.
 
