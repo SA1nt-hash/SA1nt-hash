@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Saint 👋
 
-<!--
-**SA1nt-hash/SA1nt-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student learning Python and exploring software development.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Python
+- Jupyter Notebook
+- Git and GitHub
+- Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 My Projects
+- Python Calculator — An interactive calculator built with Python.
+
+## 🎯 My Goals
+- Become confident in Python programming.
+- Learn HTML, CSS and JavaScript.
+- Build a Nigerian Gospel Lyrics Website.
+- Collaborate with other student developers.
+
+## 🔗 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/faith-owojori-b7741a458)
