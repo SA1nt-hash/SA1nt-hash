@@ -1,6 +1,6 @@
 # Hi, I'm Faith (Saint) 👋
 
-I'm a university student learning Python and exploring software development. I'm building small projects as I strengthen my programming skills.
+I'm a computer science student of Redeemers University learning Python and exploring software development. I'm building small projects as I strengthen my programming skills.
 
 ## About Me
 
